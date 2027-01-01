@@ -1,2 +1,3 @@
 # tomalcock-co-uk
-Redirects tomalcock.co.uk to my blog
+
+Forwards tomalcock.co.uk to https://thomasalcock.com/.
